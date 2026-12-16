@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-09T08:30:12Z",
+ "generated": "2026-12-16T08:10:08Z",
  "source": "AlensIS catalog_categories",
  "columns": {
   "Glasses type": {
@@ -703,6 +703,7 @@
     "4",
     "40",
     "45",
+    "48",
     "49",
     "5",
     "50",
